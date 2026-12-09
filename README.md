@@ -3,7 +3,7 @@
 
 - 🚀 I’m currently building and shipping full-stack web applications using **Agentic AI workflows** and **Antigravity**
 - 🌱 I’m self-learning core programming languages while using **AI Agents & Advanced Prompt Engineering** to go from idea to production fast
-- 🫱🏼‍🫲🏻 I’m looking to collaborate on **AI-Native Web Apps, Automation, Creative Tech Projects, and Motion Graphics**
+- 🫱🏼‍🫲🏻 I’m looking to collaborate on **AI-Native Web Apps, Automation, Web3, Creative Tech Projects, and Motion Graphics**
 - 🌐 Check out my work at **[siddharthdhawan.com](https://siddharthdhawan.com)**
 - 🏰 Latest Prototype: **[Valmora Estate](https://valmora-estate.vercel.app)** Editorial digital experience & kinetic motion concept
 - 📫 How to reach/contact me: **[siddh2803@gmail.com](mailto:siddh2803@gmail.com)**
