@@ -16,6 +16,14 @@
 
 ---
 
+<h3 align="left">Core Engineering Domains:</h3>
+
+- 🤖 **Agentic AI & Full-Stack SaaS:** Autonomous multi-agent workflows, background job queues (Redis / BullMQ), Prisma / SQLAlchemy data layers, and end-to-end tested web apps (Playwright / Vitest / pytest).
+- 🔐 **Cryptographic Trust & Web3:** Tamper-proof evidence pipelines, RFC 6962 Merkle proofs, Ed25519 signing, and Polygon smart-contract anchoring.
+- 🎨 **Creative Engineering & Motion:** Editorial web prototypes, GSAP ScrollTrigger choreography, smooth inertia scrolling, and interactive web experiences.
+
+---
+
 <h3 align="left">Featured Projects:</h3>
 
 | Project | Description | Stack |
