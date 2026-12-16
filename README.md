@@ -28,11 +28,8 @@
 
 | Project | Overview | Stack |
 |---|---|---|
-| ⚖️ **[NyayaGraph](https://github.com/siddh2803-ryu/Nyaya-Graph)** | Anti-fraud judicial PDF verification & temporal Case-State DAG platform | Python, Next.js, TypeScript, SQLAlchemy, OpenCV, pytest |
-| 🏰 **[Valmora Estate](https://github.com/siddh2803-ryu/valmora-estate)** | Editorial digital experience & luxury real estate concept ([Live](https://valmora-estate.vercel.app)) | HTML5, CSS3, JavaScript, GSAP, Lenis |
-| 🛡️ **[web3-Saakshi](https://github.com/siddh2803-ryu/web3-Saakshi)** | AI witness capturing court-ready tamper-proof web evidence on Polygon | Next.js, TypeScript, Solidity, Polygon, Playwright |
-| 🍲 **[Feed One](https://github.com/siddh2803-ryu/Feed-one)** | Feasibility-first surplus food rescue coordination with constraint matching | Next.js, TypeScript, Supabase, PostgreSQL, Vitest |
 | 🎮 **[Studio 361](https://studio361.games)** | Interactive games and creative digital tech experiments | React, TypeScript, Tailwind CSS |
+| 🏰 **[Valmora Estate](https://github.com/siddh2803-ryu/valmora-estate)** | Editorial digital experience & luxury real estate concept ([Live](https://valmora-estate.vercel.app)) | HTML5, CSS3, JavaScript, GSAP, Lenis |
 
 ---
 
