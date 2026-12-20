@@ -18,9 +18,10 @@
 
 <h3 align="left">Core Engineering Domains:</h3>
 
-- 🤖 **Agentic AI & Full-Stack SaaS:** Autonomous multi-agent workflows, background job queues (Redis / BullMQ), Prisma / SQLAlchemy data layers, and end-to-end tested web apps (Playwright / Vitest / pytest).
-- 🔐 **Cryptographic Trust & Web3:** Tamper-proof evidence pipelines, RFC 6962 Merkle proofs, Ed25519 signing, and Polygon smart-contract anchoring.
-- 🎨 **Creative Engineering & Motion:** Editorial web prototypes, GSAP ScrollTrigger choreography, smooth inertia scrolling, and interactive web experiences.
+- 🤖 **AI-Native Full-Stack & Automation:** Shipping production web apps with Next.js, TypeScript, and Node.js powered by agentic AI workflows, automated testing (Playwright / Vitest), and scalable backends (PostgreSQL, Prisma, Redis, Firebase, Supabase).
+- 🎨 **Creative Tech & Interactive Web:** Building browser games, editorial prototypes, and responsive digital experiences with GSAP ScrollTrigger choreography and smooth inertia scrolling (Lenis).
+- 🎬 **Motion Graphics & Programmatic Video:** Creating kinetic typography, animated explainers, and code-driven motion systems with Remotion and modern web animation tooling.
+- 🔗 **Web3 & Smart Contracts:** Building decentralized verification and on-chain apps using Solidity, Ethereum, Polygon, and Hardhat.
 
 ---
 
