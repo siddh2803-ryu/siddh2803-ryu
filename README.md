@@ -72,8 +72,8 @@
 
 <h3 align="left">GitHub Analytics:</h3>
 <p align="center">
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=siddh2803-ryu&langs_count=6&locale=en&layout=compact&theme=dark" alt="siddh2803-ryu Top Languages" />
-  <img height="180" src="https://github-readme-stats-eight-theta.vercel.app/api?username=siddh2803-ryu&show_icons=true&locale=en&count_private=true&theme=dark" alt="siddh2803-ryu GitHub Stats" />
+  <img height="180" src="./assets/top-langs.svg" alt="siddh2803-ryu Top Languages" />
+  <img height="180" src="./assets/github-stats.svg" alt="siddh2803-ryu GitHub Stats" />
 </p>
 
 <p align="center">
