@@ -54,6 +54,14 @@
 
 ---
 
+<h3 align="left">What I'm Focusing On Next:</h3>
+
+- ⚡ Designing reliable **agentic AI workflows** that go from concept to tested, deployed products fast
+- 🎬 Pushing **programmatic motion graphics & scroll-driven web craft** with GSAP, Lenis, and Remotion
+- 🧱 Deepening **core CS, TypeScript, Python & systems fundamentals** alongside shipping public experiments
+
+---
+
 <h3 align="left">GitHub Analytics:</h3>
 <p align="center">
   <img height="180" src="./assets/top-langs.svg" alt="siddh2803-ryu Top Languages" />
