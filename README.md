@@ -71,3 +71,11 @@
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=siddh2803-ryu&theme=dark" alt="siddh2803-ryu GitHub Streak" />
 </p>
+
+<details>
+  <summary><sub>ℹ️ How these stats stay accurate (including private repos)</sub></summary>
+  <br/>
+  <sub>
+    The <b>Top Languages</b> and <b>GitHub Stats</b> cards are generated automatically every 6 hours by a zero-dependency GitHub Action (<a href="./.github/workflows/update-stats.yml"><code>update-stats.yml</code></a>) using the GitHub GraphQL API, so private commits, PRs, issues, stars, and language breakdowns stay accurate without relying on third-party public proxies.
+  </sub>
+</details>
