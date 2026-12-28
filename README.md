@@ -89,3 +89,12 @@ If you enjoy my open-source projects, experiments, or motion prototypes, conside
 <p align="left">
   <a href="https://github.com/sponsors/siddh2803-ryu" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
 </p>
+
+---
+
+<p align="center">
+  <b>Let's build something sharp together.</b><br/><br/>
+  <a href="mailto:siddh2803@gmail.com"><img src="https://img.shields.io/badge/Email-siddh2803%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/siddharth-dhawan-582b2a240" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-Siddharth%20Dhawan-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://siddharthdhawan.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-siddharthdhawan.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+</p>
