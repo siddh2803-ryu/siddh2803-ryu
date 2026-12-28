@@ -34,10 +34,10 @@
 
 <h3 align="left">Featured Projects:</h3>
 
-| Project | Overview | Stack |
-|---|---|---|
-| 🎮 **[Studio 361](https://studio361.games)** | Interactive games and creative digital tech experiments | React, TypeScript, Tailwind CSS |
-| 🏰 **[Valmora Estate](https://github.com/siddh2803-ryu/valmora-estate)** | Editorial digital experience & luxury real estate concept ([Live](https://valmora-estate.vercel.app)) | HTML5, CSS3, JavaScript, GSAP, Lenis |
+| Project | Highlights | Stack | Links |
+|---|---|---|---|
+| 🎮 **[Studio 361](https://studio361.games)** | Interactive browser games & creative digital tech experiments | React, TypeScript, Tailwind CSS | [Live Site](https://studio361.games) |
+| 🏰 **[Valmora Estate](https://github.com/siddh2803-ryu/valmora-estate)** | Editorial luxury concept prototype with GSAP ScrollTrigger & Lenis motion physics | HTML5, CSS3, JavaScript, GSAP, Lenis | [Live Demo](https://valmora-estate.vercel.app) · [Source](https://github.com/siddh2803-ryu/valmora-estate) |
 
 ---
 
