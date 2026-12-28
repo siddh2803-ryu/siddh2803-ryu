@@ -1,6 +1,13 @@
 <h1 align="center">Hallo 🙇🏻, I'm Siddharth Dhawan 🧑🏻‍💼🔆</h1>
 <h3 align="center">AI-Native Full Stack | Building & Shipping with Agentic AI</h3>
 
+<p align="center">
+  <a href="https://siddharthdhawan.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Portfolio-siddharthdhawan.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://studio361.games" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Studio%20361-Games-6C5CE7?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Studio 361" /></a>
+  <a href="https://valmora-estate.vercel.app" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Valmora%20Estate-Live%20Demo-1E1B16?style=for-the-badge&logo=vercel&logoColor=F4EFE6" alt="Valmora Estate" /></a>
+  <a href="https://github.com/sponsors/siddh2803-ryu" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
+</p>
+
 - 🚀 I’m currently building and shipping full-stack web applications using **Agentic AI workflows** and **Antigravity**
 - 🌱 I’m self-learning core programming languages while using **AI Agents & Advanced Prompt Engineering** to go from idea to production fast
 - 🫱🏼‍🫲🏻 I’m looking to collaborate on **AI-Native Web Apps, Automation, Web3, Creative Tech Projects, and Motion Graphics**
