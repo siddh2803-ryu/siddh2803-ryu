@@ -79,3 +79,13 @@
     The <b>Top Languages</b> and <b>GitHub Stats</b> cards are generated automatically every 6 hours by a zero-dependency GitHub Action (<a href="./.github/workflows/update-stats.yml"><code>update-stats.yml</code></a>) using the GitHub GraphQL API, so private commits, PRs, issues, stars, and language breakdowns stay accurate without relying on third-party public proxies.
   </sub>
 </details>
+
+---
+
+<h3 align="left">Support My Work:</h3>
+
+If you enjoy my open-source projects, experiments, or motion prototypes, consider supporting me on **[GitHub Sponsors](https://github.com/sponsors/siddh2803-ryu)**!
+
+<p align="left">
+  <a href="https://github.com/sponsors/siddh2803-ryu" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub" /></a>
+</p>
