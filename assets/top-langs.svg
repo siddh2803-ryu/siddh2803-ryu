@@ -10,23 +10,23 @@
     <mask id="rect-mask">
       <rect x="0" y="0" width="250" height="8" fill="white" rx="5" />
     </mask>
-    <rect mask="url(#rect-mask)" x="0.00" y="0" width="202.70" height="8" fill="#3178c6" />
-    <rect mask="url(#rect-mask)" x="202.70" y="0" width="21.55" height="8" fill="#3572A5" />
-    <rect mask="url(#rect-mask)" x="224.25" y="0" width="11.53" height="8" fill="#663399" />
-    <rect mask="url(#rect-mask)" x="235.77" y="0" width="5.10" height="8" fill="#e34c26" />
-    <rect mask="url(#rect-mask)" x="240.87" y="0" width="5.01" height="8" fill="#f1e05a" />
-    <rect mask="url(#rect-mask)" x="245.88" y="0" width="4.12" height="8" fill="#A97BFF" />
+    <rect mask="url(#rect-mask)" x="0.00" y="0" width="202.63" height="8" fill="#3178c6" />
+    <rect mask="url(#rect-mask)" x="202.63" y="0" width="21.52" height="8" fill="#3572A5" />
+    <rect mask="url(#rect-mask)" x="224.15" y="0" width="11.64" height="8" fill="#663399" />
+    <rect mask="url(#rect-mask)" x="235.79" y="0" width="5.09" height="8" fill="#e34c26" />
+    <rect mask="url(#rect-mask)" x="240.88" y="0" width="5.01" height="8" fill="#f1e05a" />
+    <rect mask="url(#rect-mask)" x="245.89" y="0" width="4.11" height="8" fill="#A97BFF" />
     <g transform="translate(0, 25)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
-      <text x="15" y="10" class="lang-name">TypeScript 81.08%</text>
+      <text x="15" y="10" class="lang-name">TypeScript 81.05%</text>
     </g>
     <g transform="translate(0, 50)">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
-      <text x="15" y="10" class="lang-name">Python 8.62%</text>
+      <text x="15" y="10" class="lang-name">Python 8.61%</text>
     </g>
     <g transform="translate(0, 75)">
       <circle cx="5" cy="6" r="5" fill="#663399" />
-      <text x="15" y="10" class="lang-name">CSS 4.61%</text>
+      <text x="15" y="10" class="lang-name">CSS 4.66%</text>
     </g>
     <g transform="translate(140, 25)">
       <circle cx="5" cy="6" r="5" fill="#e34c26" />
@@ -38,7 +38,7 @@
     </g>
     <g transform="translate(140, 75)">
       <circle cx="5" cy="6" r="5" fill="#A97BFF" />
-      <text x="15" y="10" class="lang-name">Kotlin 1.65%</text>
+      <text x="15" y="10" class="lang-name">Kotlin 1.64%</text>
     </g>
   </g>
 </svg>
